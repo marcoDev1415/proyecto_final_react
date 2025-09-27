@@ -1,0 +1,150 @@
+.item-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.item-detail-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.item-detail-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.item-detail-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.item-detail-header {
+  margin-bottom: 20px;
+}
+
+.item-detail-header h1 {
+  font-size: 32px;
+  color: #2c3e50;
+  margin: 0 0 10px 0;
+  font-weight: 600;
+}
+
+.item-category {
+  background-color: #3498db;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.item-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #7f8c8d;
+  margin: 20px 0;
+}
+
+.item-detail-price {
+  margin: 30px 0;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #27ae60;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.stock-info {
+  font-size: 14px;
+  color: #95a5a6;
+}
+
+.item-detail-actions {
+  margin-top: 30px;
+}
+
+.added-to-cart {
+  text-align: center;
+  padding: 20px;
+  background-color: #d5f4e6;
+  border-radius: 8px;
+  border: 2px solid #27ae60;
+}
+
+.added-to-cart p {
+  color: #27ae60;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  font-size: 18px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.go-to-cart-btn,
+.continue-shopping-btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.go-to-cart-btn {
+  background-color: #27ae60;
+  color: white;
+}
+
+.go-to-cart-btn:hover {
+  background-color: #229954;
+}
+
+.continue-shopping-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.continue-shopping-btn:hover {
+  background-color: #2980b9;
+}
+
+@media (max-width: 768px) {
+  .item-detail {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 20px;
+  }
+  
+  .item-detail-header h1 {
+    font-size: 24px;
+  }
+  
+  .price {
+    font-size: 24px;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+}
+
